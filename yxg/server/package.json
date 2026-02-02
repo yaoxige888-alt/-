@@ -1,0 +1,13 @@
+{
+  "name": "yxg-tts-server",
+  "version": "1.0.0",
+  "description": "TTS 代理服务，对接火山引擎长文本语音合成",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
